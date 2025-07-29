@@ -1,6 +1,6 @@
 ---
 title: "Black Diamond Trailhead Improvements at Taughannock Falls State Park"
-date: "2025-06-04"
+date: "2025-07-28"
 hero: "/images/gorge-road-parking/excavation-progress.jpg"
 description: "Keep up to date with the latest progress of the park's improvements: moving the Jacksonville parking lot to a new area at the Gorge Road intersection with Black Diamond, and replacing the footbridge at the top of the park."
 tags:
